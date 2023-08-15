@@ -1,11 +1,11 @@
 Welcome to the Pa-Palchar wiki!
-# 1.1 Purpose
+# **1.1 Purpose**
 The primary purpose of our events application is to serve as a comprehensive and dynamic resource that keeps individuals informed and engaged with the rich tapestry of events taking place within their city. We recognize that modern urban life is bustling with a diverse array of events – from cultural exhibitions, musical performances, and food festivals to educational seminars, sports matches, and community gatherings. However, in the midst of their busy routines, individuals often find it challenging to stay up-to-date with the myriad of events occurring around them.
 
 Our application steps in to address this gap by providing a centralized platform that curates and showcases a wide spectrum of events, ensuring that no captivating opportunity goes unnoticed. By seamlessly aggregating event information from various sources and categories, our application empowers users to effortlessly discover events that resonate with their interests, passions, and schedules.
 
 At its core, the application is driven by the conviction that access to local events enriches people's lives by fostering cultural enrichment, personal growth, and community connections. For instance, by alerting users to upcoming art exhibitions, the application encourages a deeper appreciation of the arts. By highlighting workshops and lectures, it cultivates continuous learning and skills development. By presenting local sports matches, it fuels a sense of belonging and support for the community's teams.
-# 1.2 Scope 
+# **1.2 Scope** 
 1. Event Discovery:
 
 · The app will provide a user-friendly interface for browsing and discovering various events happening in the city.
@@ -95,4 +95,5 @@ Out of Scope:
 · Direct event organizing tools (focus on user experience).
 
 · Integration with third-party event management systems (focus on curated listings within the ap
+# 
 

@@ -130,3 +130,115 @@
 · Criteria: Users should receive clear error messages with suggestions for corrective actions in case of input errors.
 
 · Measurement: Percentage of users who successfully recover from input errors without abandoning the task: 90% or higher.
+# **3.4 Performance Requirements**
+1. **Number of Terminals:**
+
+· The app should be designed to support a substantial number of terminals, ensuring that users across various devices can simultaneously access the app without experiencing performance degradation.
+
+2. **Number of Simultaneous Users:**
+
+· The app should be capable of accommodating a significant number of simultaneous users during peak usage periods. This includes ensuring seamless performance and quick response times even when the user load is high.
+
+3. **Amount and Type of Information:**
+
+· The app needs to handle a diverse range of event-related information, including event names, descriptions, dates, times, locations, images, and user-generated content. It should manage this information efficiently to provide users with accurate and timely event details.
+
+4. **Dynamic Numerical Requirements:**
+
+· The app should be designed to handle varying numbers of transactions and tasks initiated by users. This includes event searches, event attendance confirmations, data updates, and interactions with event-related content.
+
+· The app should be able to process varying amounts of data, including event data, user profiles, comments, reviews, and images associated with events. It should handle data processing efficiently to provide a smooth user experience.
+# **3.5 Logical Database Requirements**
+1. **Types of Information Used by Various Functions:**
+
+· Event Information: Event name, description, date, time, location, category, organizer details.
+
+· User Profiles: User details, preferences, attended events history.
+
+· User-Generated Content: Event comments, ratings, and reviews.
+
+2. **Frequency of Use:**
+
+· Event Information: Frequently accessed by users browsing and searching for events.
+
+· User Profiles: Accessed when users log in, update preferences, and view their history.
+
+· User-Generated Content: Accessed when users read and post comments, ratings, and reviews.
+
+3. **Accessing Capabilities:**
+
+· Event Information: Users should be able to search, view, and mark attendance for events.
+
+· User Profiles: Users should be able to create, update, and view their profiles.
+
+· User-Generated Content: Users should be able to view and interact with comments, ratings, and reviews.
+
+4. **Data Entities and Their Relationships:**
+
+· Entities: Events, Users, Comments, Ratings.
+
+· Relationships: Users attend Events; Users post Comments and Ratings for Events.
+
+5. **Integrity Constraints:**
+
+· Event Information: Event dates and times should be within valid ranges; event locations should be accurate.
+
+· User Profiles: User emails should be unique; user preferences should adhere to predefined categories.
+
+· User-Generated Content: Ratings should be within a specific range (e.g., 1 to 5); comments should be within character limits.
+
+6. **Data Retention Requirements:**
+
+· Event Information: Events should be retained for at least 6 months after the event date.
+
+· User Profiles: User profiles should be retained as long as the user account exists.
+
+· User-Generated Content: Comments, ratings, and reviews should be retained indefinitely for historical purposes.
+# **3.6 Design Constraints**
+1. **Platform Compatibility:**
+
+· **Constraint:** The app must be designed to work seamlessly on both Android and iOS platforms, ensuring compatibility with a wide range of mobile devices.
+
+2. **Accessibility Compliance:**
+
+· **Constraint:** The app's user interface and interactions shall adhere to accessibility standards (e.g., WCAG) to ensure inclusivity for users with disabilities.
+
+3. **Data Privacy Regulations:**
+
+· **Constraint:** The app must comply with data protection regulations (e.g., GDPR, HIPAA) by implementing robust data encryption, secure user authentication, and obtaining user consent for data collection.
+
+4. **Localization Requirements:**
+
+· **Constraint:** The app must support multiple languages and cultural nuances to cater to a diverse user base across different regions.
+
+5. **Network Connectivity:**
+
+· **Constraint:** The app should function effectively in areas with varying levels of network connectivity, including offline capabilities for basic tasks.
+
+6. **Performance Efficiency:**
+
+· **Constraint:** The app's design should prioritize performance efficiency to ensure smooth user interactions and quick loading times, even on devices with limited resources.
+
+7. **Third-Party Integrations:**
+
+· **Constraint:** The app should be designed to seamlessly integrate with third-party services like the Google Maps API, adhering to their usage guidelines and requirements.
+
+8. **User Data Storage:**
+
+· **Constraint:** Personally identifiable information (PII) of users must be securely stored and managed in accordance with legal and privacy regulations.
+
+9. **Event Organizer Access:**
+
+· **Constraint:** If provided, the app's event submission and management interface for event organizers shall ensure secure authentication and validation.
+
+10. **UI/UX Consistency:**
+
+· **Constraint:** The app's user interface and experience shall maintain consistency across different platforms, screen sizes, and devices to provide a unified look and feel.
+
+11. **Development Timeline:**
+
+· **Constraint:** The app's design and development must be completed within the allocated project timeline, ensuring a timely release.
+
+12. **Budget Constraints:**
+
+· **Constraint:** The app's design and development process shall adhere to the approved budget, considering costs related to design, development, testing, and deployment.

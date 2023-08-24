@@ -1,3 +1,5 @@
 Video link: 
 
-https://eafit-my.sharepoint.com/personal/pmorenoq_eafit_edu_co/_layouts/15/onedrive.aspx?login_hint=pmorenoq%40eafit%2Eedu%2Eco&id=%2Fpersonal%2Fpmorenoq_eafit_edu_co%2FDocuments%2FProyecto%20Integrador%201%202023-2%2FEntrega%20video
+https://eafit-my.sharepoint.com/:v:/g/personal/pmorenoq_eafit_edu_co/EbcJh_g3U05HiEJ7yRhaPUcBf52G1pgaVaF94WpZ7tR8xw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=PwIMvJcuments%2FProyecto%20Integrador%201%202023-2%2FEntrega%20video
+
+El anterior link no mostraba el video, corrección realizada.

@@ -1,1 +1,2 @@
-Enlace video entrega 2: https://eafit-my.sharepoint.com/personal/pmorenoq_eafit_edu_co/_layouts/15/onedrive.aspx?login_hint=pmorenoq%40eafit%2Eedu%2Eco&id=%2Fpersonal%2Fpmorenoq_eafit_edu_co%2FDocuments%2FProyecto%20Integrador%201%202023-2%2FEntrega%202&Video%entrega2%pa-palchar&video
+preview:
+https://eafit-my.sharepoint.com/:v:/g/personal/pmorenoq_eafit_edu_co/Ede6kg03qhlNvQkrjJWcfT4BAf1Til--AVRtLq0B-hW3wQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=bz5G9n

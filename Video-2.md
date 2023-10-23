@@ -1,2 +1,0 @@
-preview:
-https://eafit-my.sharepoint.com/:v:/g/personal/pmorenoq_eafit_edu_co/Ede6kg03qhlNvQkrjJWcfT4BAf1Til--AVRtLq0B-hW3wQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=bz5G9n
